@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins" ,sans-serif;
+}
+
+.img1 h2{
+   color: white;
+   text-transform: uppercase;
+   font-weight: 600;
+   letter-spacing: 2px;
+   font-size: 37px;
+}
+
+.mainnav{
+    width: 100%;
+    height: 70px;
+    background-color: #214FAD;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px;
+    align-items: center;
+    font-size: larger;
+}
+.mainnav a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    padding: 15px;
+}
+
+.mainnav button{
+    font-size: 17px;
+    padding: 8px 30px;
+    border-radius: 30px;
+    border: none;
+    color: white;
+    background-color: #FF6496;
+    cursor: pointer;
+}
+.heromain{
+    background-color: #2249A1;
+    height: 89vh;
+    width: 100%;
+    display: flex;
+
+}
+.left{
+    color: white;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    /* border: 2px solid white; */
+
+}
+.left h2{
+    font-size: 40px;
+    text-align: center;
+    margin: 0 80px;
+}
+.left h4{
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.right{
+    width: 50%;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.right img{
+    width:60% ;
+    border-radius: 8px;
+}
+
+.heromain button{
+    font-size:18px;
+    padding: 20px 80px;
+    border-radius: 30px;
+    border: none;
+    font-weight: 600;
+    color: white;
+    background-color: #FF6496;
+}
+.logos{
+   width: 100%;
+   outline:1px solid #2249A1;
+   background-color: #2249A1;
+   display: flex;
+   justify-content: space-between;
+   padding: 0 50px;
+}
+.face img{
+    width: 100px;
+}
+
+.face{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 7vw;
+}
+.new{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.new h5{
+    font-size: 20px;
+    color: white;
+    font-weight: 300;
+    line-height: 20px;
+}
+.logos .heading{
+    font-weight: 400;
+    color: white;
+    font-size: 17px;
+    line-height: 20px;
+    padding: 0 20px;
+}
+.new img{
+    width: 60px;
+    border-radius: 50%;
+}
